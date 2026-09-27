@@ -1,90 +1,46 @@
-# Formation HTML de A à Z
+# HTML — Formation YouTube
 
-![La Minute De Code](https://www.laminutedecode.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fhtniyx9j%2Fproduction%2F0560ad205c64064f7db4de067867d1c492040075-1920x1080.webp&w=1920&q=75)
+Code source de la formation **HTML** disponible sur la chaîne YouTube **La Minute de Code**.
 
-## 📚 Présentation de la formation
+Cette formation a pour objectif de découvrir et maîtriser les bases du HTML à travers des cours progressifs et des exercices pratiques.
 
-Cette formation complète **HTML de A à Z** couvre tous les fondamentaux du HTML, de la structure de base aux concepts avancés comme la sémantique, l'accessibilité et les formulaires. Vous apprendrez à concevoir des pages web bien organisées et optimisées tout en suivant les bonnes pratiques du développement.
+## 📚 Au programme
 
-## 🎯 Ce que vous apprendrez
+- Structure d'une page HTML
+- Balises HTML
+- Texte et typographie
+- Liens et boutons
+- Listes
+- Formulaires et inputs
+- Tableaux
+- Médias
+- HTML sémantique
+- Accessibilité
+- Meta tags et SEO
+- Exercices pratiques
 
-- Compréhension solide du HTML, de ses balises aux meilleures pratiques
-- Approfondissement des concepts avancés : sémantique, accessibilité, formulaires
-- Exercices pratiques et projets concrets pour solidifier vos connaissances
-- Optimisation et structuration des pages web pour une meilleure expérience utilisateur
+## ▶️ La formation
 
-## 👥 Public cible
+Retrouve la formation et mes autres tutoriels directement sur YouTube :
 
-Cette formation est idéale pour les débutants et ceux qui souhaitent renforcer leurs compétences en HTML.
+🔴 YouTube → https://www.youtube.com/@laminutedecode
 
-## 📋 Structure du cours
+## 💻 Code source
 
-### Contenu de la formation
+Ce repository contient les fichiers et le code utilisés dans les tutoriels de la formation YouTube.
 
-| # | Chapitre |
-|---|----------|
-| 1 | Présentation |
-| 2 | Préparation à la formation |
-| 3 | Structure HTML |
-| 4 | Les balises de bases |
-| 5 | Les balises liées au texte |
-| 6 | Eléments block et inline |
-| 7 | Les listes |
-| 8 | Liens et boutons |
-| 9 | Class et Id |
-| 10 | Système Parent Enfant |
-| 11 | Exercice 1 présentation |
-| 12 | Exercice 1 |
-| 13 | Les formulaires |
-| 14 | Les types d'inputs |
-| 15 | Les attributs |
-| 16 | SelectBox et DataList |
-| 17 | Exercice 2 présentation |
-| 18 | Exercice 2 |
-| 19 | Les medias |
-| 20 | Entités, emojis et icones |
-| 21 | Intégrer du CSS |
-| 22 | Intégrer du Javascript |
-| 23 | Les tableaux |
-| 24 | Exercice 3 présentation |
-| 25 | Exercice 3 |
-| 26 | Exercice 4 présentation |
-| 27 | Exercice 4 |
-| 28 | La sémantique |
-| 29 | Typographies |
-| 30 | Favicon |
-| 31 | Meta description |
-| 32 | Meta OG |
-| 33 | L'accessibilité |
-| 34 | Emmet |
-| 35 | TabIndex |
-| 36 | Créer des raccourcis HTML |
-| 37 | Astuces VS codes |
-| 38 | Attributs aria |
-| 39 | Exercice final présentation |
-| 40 | Exercice final |
+Les différents fichiers correspondent aux notions et exercices abordés au fil des vidéos.
 
-## 📂 Organisation des fichiers
+## 🌐 La Minute de Code
 
-- **00-Livret** : Contient un livret PDF avec le contenu théorique du cours
-- **Chapitres 1-32** : Dossiers organisés par chapitre avec les ressources nécessaires
-
-## 🚀 Comment utiliser cette formation
-
-1. Commencez par consulter le livret dans le dossier `00-Livret`
-2. Suivez les chapitres dans l'ordre pour une progression optimale
-3. Réalisez les exercices pratiques pour consolider vos connaissances
-4. Consultez les solutions fournies en cas de besoin
-
-## 🔗 Ressources utiles
-
-- [Formation complète sur La Minute De Code](https://www.laminutedecode.com/tutoriels/apprendre-le-html-de-a-a-z)
-- [Documentation officielle HTML (MDN)](https://developer.mozilla.org/fr/docs/Web/HTML)
-
-## 📞 Support et contact
-
-Si vous avez des questions ou rencontrez des difficultés, n'hésitez pas à contacter notre équipe de support via le site [La Minute De Code](https://www.laminutedecode.com).
+📸 Instagram → https://www.instagram.com/laminutedecode/  
+🎵 TikTok → https://www.tiktok.com/@laminutedecode  
+🔴 YouTube → https://www.youtube.com/@laminutedecode  
+💼 LinkedIn → https://linkedin.com/in/jonathanbtz  
+👍 Facebook → https://www.facebook.com/laminutedecodepage/  
+💬 Discord → https://discord.com/invite/HErpkxbmbS  
+🟣 Twitch → https://www.twitch.tv/laminutedecode  
 
 ---
 
-© 2025 La Minute De Code. Tous droits réservés.
+⭐ Si ce repository ou mes tutoriels t'aident, n'hésite pas à laisser une étoile au projet et à t'abonner à **La Minute de Code**.
